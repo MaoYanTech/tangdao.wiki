@@ -11,6 +11,10 @@
 * [action 管理](https://github.com/MaoYanTech/tangdao/wiki/manage-action)
 * [自动创建 reducer](https://github.com/MaoYanTech/tangdao/wiki/update-state)
 
+## 插件
+
+* [loading](https://github.com/MaoYanTech/tangdao/wiki/loading)
+
 ## API 列表
 
 * [tangdao(opts)](https://github.com/MaoYanTech/tangdao/wiki/tangdao(opts))
